@@ -1,27 +1,32 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Shikher Singh | AI/ML Engineer</title>
-  <meta name="description" content="Shikher Singh, AI/ML engineer and Computer Science and Engineering major at Lovely Professional University. Explore Agri-AI, COPDS and my CPU scheduling simulator.">
-  <meta name="theme-color" content="#f9fafb">
-  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&amp;display=swap" rel="stylesheet">
-  <script>
-    try {
-      const theme = localStorage.getItem('theme');
-      if (theme === 'dark' || (!theme && matchMedia('(prefers-color-scheme: dark)').matches))
-        document.documentElement.dataset.theme = 'dark';
-    } catch {}
-  </script>
-  <link rel="stylesheet" href="styles.css">
-  <script type="importmap">
-    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}
-  </script>
-  <script defer src="script.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shikher Singh | AI &amp; ML Engineering</title>
+<meta name="description" content="Shikher Singh, computer science undergraduate at LPU. Explore Relay's LLM routing benchmark, applied machine learning projects, and open-source code.">
+<meta name="theme-color" content="#f8f9f7">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Inter:wght@400..800&amp;display=swap" rel="stylesheet">
+<script>try{const t=localStorage.getItem('theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.dataset.theme='dark'}catch{}</script>
+<style>
+:root{color-scheme:light;--bg:#f8f9f7;--surface:#fff;--text:#152927;--muted:#52655f;--line:#d8e1dc;--accent:#076b59;--strong:#064b40;--tint:#dcefe8;--dark:#102c29;--shadow:0 16px 48px #1529270c;--bar:72px} 
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0d1918;--surface:#142321;--text:#edf5f0;--muted:#b4c9c1;--line:#2a403a;--accent:#8be2c3;--strong:#9dedce;--tint:#203e36;--dark:#0c191c;--shadow:0 16px 48px #0003}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,p{margin:0}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:.3em}button{font:inherit;cursor:pointer;color:inherit}img{max-width:100%;display:block}svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+[hidden],.symbols,.dark-icon,[data-theme="dark"] .light-icon{display:none!important}[data-theme="dark"] .dark-icon{display:block!important}.wrap{width:min(1120px,92%);margin-inline:auto}.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:8px;z-index:99;background:var(--surface);padding:.6rem 1rem}.mono,.eyebrow,.number,.tag,.date,.metric small,.kicker{font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Consolas,monospace;font-weight:500}.eyebrow,.kicker{letter-spacing:.11em;text-transform:uppercase;color:var(--accent);font-size:.76rem}.kicker{display:flex;gap:.65rem;align-items:center}.kicker:before{content:"";width:19px;height:1px;background:currentColor}.section{padding:76px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px}.section-head h2{font-size:clamp(1.75rem,3.6vw,2.65rem);line-height:1.14;letter-spacing:-.055em;margin-top:6px}.section-head p{max-width:440px;color:var(--muted);font-size:.94rem}.description{color:var(--muted)}
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}.bar{height:var(--bar);display:flex;align-items:center;gap:26px}.brand{font-weight:750;letter-spacing:-.045em;font-size:1.12rem;display:flex;gap:9px;align-items:center;flex-shrink:0}.brand svg{width:25px;height:29px;color:var(--accent)}nav{display:flex;align-items:center;gap:23px;margin-left:auto;white-space:nowrap;font-size:.86rem;font-weight:550;color:var(--muted)}nav a[aria-current]{color:var(--accent);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}.controls{display:flex;gap:8px;margin-left:3px}.icon-button{display:grid;place-items:center;border-radius:9px;width:40px;height:40px;border:1px solid var(--line);background:var(--surface)}.icon-button:hover{background:var(--tint);text-decoration:none}#toggle{display:none}
+.hero{padding:76px 0 68px;background-image:radial-gradient(circle at 75% 1%,var(--tint),transparent 37%)}.hero-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(260px,.75fr);gap:clamp(32px,6vw,82px);align-items:center}.availability{display:inline-flex;gap:9px;align-items:center;font-size:.8rem;font-weight:650;color:var(--accent);padding:.33rem .7rem;background:var(--tint);border-radius:4px}.availability i{width:8px;height:8px;background:var(--accent);border-radius:50%}.name{font-size:1rem;font-weight:680;margin:21px 0 8px}.hero h1{max-width:800px;font-size:clamp(2.7rem,5.7vw,5.1rem);line-height:1.01;font-weight:700;letter-spacing:-.073em}.hero h1 span{color:var(--accent)}.intro{font-size:clamp(1.01rem,1.65vw,1.14rem);color:var(--muted);max-width:610px;margin:22px 0 25px}.actions,.socials,.inline-links{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.btn{display:inline-flex;gap:8px;align-items:center;justify-content:center;padding:11px 16px;min-height:45px;font-weight:650;border:1px solid var(--line);border-radius:7px;background:var(--surface);font-size:.88rem;white-space:normal}.btn:hover{background:var(--tint);text-decoration:none}.btn.primary{background:#076b59;color:#fff;border-color:#076b59}.btn.primary:hover{background:#064b40}.socials{margin-top:22px;gap:16px}.socials a,.text-link{display:inline-flex;align-items:center;gap:6px;color:var(--accent);font-size:.88rem;font-weight:650}.portrait-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px;box-shadow:var(--shadow)}#studio{position:relative;display:grid;place-items:center;width:100%;aspect-ratio:4/4;background:var(--tint);overflow:hidden;border-radius:8px}#studio img,#studio canvas{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}#studio.is-3d img{visibility:hidden}#studio canvas{cursor:grab}#studio canvas:active{cursor:grabbing}.initials{color:var(--accent);font-weight:750;letter-spacing:-.09em;font-size:5rem}#studio:has(img) .initials,#studio.is-3d .initials{display:none}#view{padding:7px 9px;background:var(--tint);border:0;border-radius:6px;margin:8px 0 0;font-size:.82rem;color:var(--accent);font-weight:650}.id-line{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 4px 3px}.id-line strong{font-size:1rem}.id-line .mono{font-size:.72rem;color:var(--accent)}.id-sub{font-size:.83rem;color:var(--muted);padding:0 4px 3px}.quickfacts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:40px}.quickfacts div{padding:15px 20px;border-right:1px solid var(--line)}.quickfacts div:last-child{border-right:0}.quickfacts small{display:block;color:var(--muted);font-size:.75rem}.quickfacts b{font-size:.95rem;font-weight:650}
+.feature{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}.feature-top{display:grid;grid-template-columns:1fr 1fr;gap:0}.feature-main{padding:clamp(24px,4vw,42px)}.feature-main h3{font-size:clamp(1.85rem,3.5vw,2.8rem);letter-spacing:-.055em;line-height:1.12;margin:10px 0 15px}.feature-main p{color:var(--muted);margin-bottom:20px}.feature-main .date{font-size:.72rem;color:var(--accent)}.feature-visual{background:#102d2a;color:#e7f6ed;position:relative;padding:clamp(23px,4.5vw,42px);display:flex;flex-direction:column;justify-content:center;min-height:320px;background-image:radial-gradient(#b4e5c724 1px,transparent 1px);background-size:20px 20px}.feature-visual .mono{color:#91d9be;font-size:.75rem;letter-spacing:.11em}.diagram{margin:22px 0;display:grid;grid-template-columns:.8fr 1fr 1fr;align-items:center;gap:12px}.node{border:1px solid #739e91;border-radius:7px;background:#173a35;text-align:center;padding:12px 7px;font-size:.82rem;font-weight:650;line-height:1.35}.node small{display:block;margin-top:4px;font-size:.68rem;color:#a7c9c0;font-weight:400}.node.router{border-color:#b4eed4;background:#24594b;box-shadow:0 0 0 4px #b4eed41a}.models{display:grid;gap:11px}.model{position:relative}.model:before,.router:before{content:"";position:absolute;left:-13px;width:12px;top:50%;border-top:1px solid #91d9be}.router{position:relative}.diagram-note{font-size:.78rem;color:#a7c9c0;line-height:1.5}.metrics{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line)}.metric{padding:22px 25px;border-right:1px solid var(--line)}.metric:last-child{border-right:0}.metric strong{font-size:clamp(1.55rem,3.2vw,2.6rem);letter-spacing:-.06em;line-height:1.1;font-weight:720;display:block}.metric small{display:block;color:var(--accent);font-size:.72rem;margin:6px 0 4px}.metric p{font-size:.82rem;color:var(--muted);line-height:1.45}.feature-bottom{padding:25px clamp(24px,4vw,42px) 30px;display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:start}.feature-bottom h4{font-size:1rem;margin-bottom:8px}.feature-bottom p{font-size:.89rem;color:var(--muted)}.feature-bottom p+p{margin-top:.75rem}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:.82rem;line-height:1.45;font-variant-numeric:tabular-nums}th,td{padding:9px 8px;text-align:left;border-bottom:1px solid var(--line)}th{font-size:.73rem;color:var(--muted);font-weight:600}td:not(:first-child),th:not(:first-child){text-align:right;white-space:nowrap}tbody tr:first-child{background:var(--tint);font-weight:650;color:var(--strong)}.note{font-size:.76rem!important;line-height:1.45;margin-top:9px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.project{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);background:var(--surface);border-radius:11px;overflow:hidden}.project .cover{aspect-ratio:600/325;width:100%;object-fit:cover}.project .body{padding:22px;display:flex;flex-direction:column;flex:1}.project .date{font-size:.7rem;color:var(--accent);text-transform:uppercase;letter-spacing:.05em}.project h3{font-size:1.32rem;line-height:1.22;letter-spacing:-.035em;margin:9px 0 10px}.project p{font-size:.9rem;color:var(--muted);line-height:1.65}.project .facts{font-size:.8rem;color:var(--muted);border-left:2px solid var(--accent);padding:5px 0 5px 10px;margin:14px 0 18px}.tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.tag{font-size:.69rem;border:1px solid var(--line);border-radius:4px;padding:3px 7px;color:var(--muted)}.project .inline-links{margin-top:auto;padding-top:13px;border-top:1px solid var(--line);gap:14px}.project .inline-links a{font-size:.83rem}
+.two-cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:25px}.panel h3{font-size:1.15rem;letter-spacing:-.025em;margin-bottom:9px}.panel p{font-size:.92rem;color:var(--muted)}.skill-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}.skill-group{padding:12px 0 0;border-top:1px solid var(--line)}.skill-group h4{font-size:.91rem;margin-bottom:4px}.skill-group p{font-size:.84rem}.panel .kicker{margin-bottom:9px}.credential{display:flex;align-items:flex-start;gap:14px;margin:14px 0;padding:14px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}.credential svg{color:var(--accent);width:25px;height:25px;margin-top:3px}.credential b{display:block;font-size:.94rem;line-height:1.45}.credential p{font-size:.8rem}.credential a{color:var(--accent);font-weight:650;font-size:.82rem}.contact-box{background:var(--dark);color:#edf7ef;padding:clamp(28px,5vw,55px);border-radius:13px;display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center}.contact-box h2{font-size:clamp(1.8rem,3.8vw,3rem);letter-spacing:-.05em;line-height:1.2;margin:9px 0}.contact-box p{color:#b4d1c7;max-width:580px}.contact-box .kicker{color:#91d9be}.contact-box .btn{background:#e5f4ed;color:#12382d;border-color:#e5f4ed}.email{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:18px;overflow-wrap:anywhere}.email a{color:#def7eb;font-size:.9rem}.email .icon-button{background:#24473f;border-color:#64897c;color:#e5f4ed;width:36px;height:36px}.feedback{font-size:.78rem;color:#c2e5d7}.footer{padding:24px 0 30px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:.76rem}
+@media(max-width:900px){.bar{gap:12px}nav{gap:12px}.hero-grid{grid-template-columns:1.2fr .8fr;gap:28px}.grid{grid-template-columns:1fr 1fr}.project:last-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.8fr) 1fr}.project:last-child .cover{height:100%;aspect-ratio:auto;object-fit:cover}.feature-bottom{grid-template-columns:1fr}.section{padding:58px 0}}
+@media(max-width:730px){:root{--bar:64px}.wrap{width:91%}.bar{justify-content:space-between}.brand{font-size:1rem}nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--surface);border-bottom:1px solid var(--line);padding:12px 4.5% 18px;flex-direction:column;align-items:stretch;gap:0}nav.open{display:flex}nav a{padding:9px 0}#toggle{display:grid}.hero{padding:43px 0 40px}.hero-grid{grid-template-columns:1fr;gap:28px}.hero h1{font-size:clamp(2.65rem,10.6vw,4.4rem)}.portrait-card{max-width:360px}.quickfacts{margin-top:27px}.quickfacts div{padding:10px 8px}.quickfacts small{font-size:.64rem}.quickfacts b{font-size:.78rem}.section{padding:43px 0}.section-head{display:block;margin-bottom:20px}.section-head p{margin-top:8px}.feature-top{grid-template-columns:1fr}.feature-visual{min-height:0;padding:25px 16px}.diagram{gap:10px}.node{padding:10px 5px;font-size:.75rem}.node small{font-size:.62rem}.metric{padding:14px 12px}.metric strong{font-size:1.45rem}.metric small{font-size:.61rem}.metric p{font-size:.73rem}.grid,.two-cols{grid-template-columns:1fr}.project:last-child{grid-column:auto;display:flex}.project:last-child .cover{height:auto;aspect-ratio:600/325}.contact-box{grid-template-columns:1fr}.contact-box .actions{align-items:flex-start}.panel{padding:18px}.skill-list{grid-template-columns:1fr}.feature-bottom{gap:20px;padding:20px 17px}.feature-main{padding:24px 20px}.socials{gap:13px}.footer{font-size:.72rem}}
+@media(max-width:360px){.brand svg{width:20px}.bar{gap:6px}.controls{gap:5px}.icon-button{width:36px;height:36px}.metric strong{font-size:1.25rem}.metric p{font-size:.65rem}.metric{padding:12px 8px}.quickfacts b{font-size:.7rem}.btn{padding:10px 12px}.diagram{gap:8px}th,td{padding:7px 5px;font-size:.73rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
+<script defer src="script.js"></script>
 </head>
 <body>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -47,183 +52,47 @@
     <symbol id="copy-icon" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 4V3H3v12h1"/></symbol>
     <symbol id="play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4z"/></symbol>
   </svg>
-  <a class="skip" href="#home">Skip to content</a>
-  <header>
-    <div class="wrap bar">
-      <a class="brand" href="#home" aria-label="Shikher Singh, home"><svg aria-hidden="true"><use href="#mark"/></svg>Shikher Singh</a>
-      <nav id="navigation" aria-label="Main">
-        <a href="#home" aria-current="location">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <div class="controls">
-        <button class="icon-button" id="theme" aria-label="Dark mode" aria-pressed="false">
-          <svg class="light-icon"><use href="#moon"/></svg><svg class="dark-icon"><use href="#sun"/></svg>
-        </button>
-        <button class="icon-button" id="toggle" aria-label="Menu" aria-controls="navigation" aria-expanded="false">
-          <svg><use href="#menu"/></svg>
-        </button>
-      </div>
-    </div>
-  </header>
-  <main>
-    <section id="home" aria-labelledby="name">
-      <div class="wrap hero">
-        <div class="intro">
-          <div class="status"><span></span>Open to internships</div>
-          <h1 id="name">Shikher Singh<span>.</span></h1>
-          <p class="headline"><strong>AI/ML Engineer</strong>Computer Science &amp; Engineering Major</p>
-          <p class="pitch">I use machine learning to forecast crop yields and flag risky online conversations for human review.</p>
-          <div class="actions">
-            <a class="primary" href="assets/Shikher_CV.pdf" download><svg><use href="#download"/></svg>Download CV (PDF)</a>
-            <a href="https://www.linkedin.com/in/shiker-singh01/" target="_blank" rel="noopener"><svg><use href="#linkedin"/></svg>LinkedIn</a>
-            <a href="https://github.com/Shikhersingh01" target="_blank" rel="noopener"><svg><use href="#github"/></svg>GitHub</a>
-            <a href="https://leetcode.com/u/shikher_singh/" target="_blank" rel="noopener" aria-label="LeetCode profile"><svg><use href="#leetcode"/></svg>LeetCode</a>
-          </div>
-        </div>
-        <div class="visual">
-          <div class="orbit" aria-hidden="true"><i></i><i></i><i></i></div>
-          <div id="studio">
-            <span class="initials" aria-hidden="true">SS</span>
-            <img src="assets/profile.jpg" alt="Shikher Singh in a navy blue shirt" width="1254" height="1254" fetchpriority="high">
-          </div>
-          <div class="badge code" aria-hidden="true"><svg><use href="#code"/></svg></div>
-          <div class="badge network" aria-hidden="true"><svg><use href="#network"/></svg></div>
-          <div class="badge database" aria-hidden="true"><svg><use href="#database"/></svg></div>
-          <button id="view" hidden>View photo</button>
-        </div>
-      </div>
-    </section>
-    <section id="about" class="band">
-      <div class="wrap about reveal">
-        <div>
-          <h2>About me</h2>
-          <p>I’m Shikher Singh, an AI/ML engineer from Jammu. I’m pursuing a B.Tech at Lovely Professional University, majoring in Computer Science and Engineering (CSE) with a minor in AI and machine learning.</p>
-          <p>I like studying how small changes to an algorithm affect people. In COPDS, I explored how the detection threshold affects missed cases and false alarms. In my C++ scheduler, I worked on reducing the wait for CPU time.</p>
-          <div class="facts"><span><svg><use href="#pin"/></svg>Jammu, India</span><span><svg><use href="#cap"/></svg>B.Tech CSE · LPU</span></div>
-        </div>
-        <img class="schematic" src="assets/workstation.svg" alt="" width="460" height="300" loading="lazy">
-      </div>
-    </section>
-    <section id="skills" class="band">
-      <div class="wrap reveal">
-        <h2>Technical skills</h2>
-        <div class="skills grid">
-          <article>
-            <svg><use href="#code"/></svg><h3>Languages &amp; tools</h3>
-            <h4>Programming</h4><p>C, C++, Python and Java</p>
-            <h4>Databases &amp; web</h4><p>SQL (Oracle SQL), HTML, CSS and JavaScript</p>
-            <h4>Tools &amp; libraries</h4><p>Git, GitHub, scikit-learn, XGBoost, pandas, NumPy, Gradio and Streamlit</p>
-          </article>
-          <article>
-            <svg><use href="#layers"/></svg><h3>Core computer science</h3>
-            <h4>Algorithms</h4><p>Data structures &amp; algorithms, time complexity analysis and graph theory</p>
-            <h4>Computer networking</h4><p>TCP/UDP, IP/CIDR and HTTP/DNS</p>
-            <h4>Systems</h4><p>Digital logic and CPU scheduling</p>
-          </article>
-          <article>
-            <svg><use href="#network"/></svg><h3>AI &amp; machine learning</h3>
-            <h4>Supervised classification</h4><p>Perceptron, logistic regression, naïve Bayes, KNN, decision trees and SVM</p>
-            <h4>Evaluation metrics</h4><p>Confusion matrix, precision, recall, F1, ROC-AUC and AUC-PR</p>
-          </article>
-        </div>
-      </div>
-    </section>
-    <section id="projects" class="band">
-      <div class="wrap reveal">
-        <h2>Selected projects</h2>
-        <div class="projects grid">
-          <article class="project agriculture">
-            <div class="cover"><img src="assets/agri.svg" width="600" height="325" loading="lazy" alt=""></div>
-            <div class="details">
-              <span class="field">Precision agriculture</span>
-              <h3>Agri-AI</h3>
-              <p>I combined soil data and local weather to estimate crop yields and recommend fertilizers for farms in North India.</p>
-              <div class="tags"><span>Python</span><span>XGBoost</span><span>Gradio</span><span>Open-Meteo</span></div>
-              <div class="links">
-                <a href="https://huggingface.co/spaces/Shikher2035b/agri-ai-crop-prediction" target="_blank" rel="noopener" aria-label="Agri-AI demo on Hugging Face"><svg><use href="#play"/></svg>Hugging Face</a>
-                <a href="https://github.com/Shikhersingh01/Agriai" target="_blank" rel="noopener" aria-label="Agri-AI on GitHub"><svg><use href="#github"/></svg>GitHub</a>
-              </div>
-            </div>
-          </article>
-          <article class="project safety">
-            <div class="cover"><img src="assets/safety.svg" width="600" height="325" loading="lazy" alt=""></div>
-            <div class="details">
-              <span class="field">Natural language processing</span>
-              <h3>Child Online Predator Detection System (COPDS)</h3>
-              <p>I combined text features with patterns in chat behaviour to flag conversations for human review. I evaluated the model on the PAN-2012 dataset.</p>
-              <div class="tags"><span>scikit-learn</span><span>TF-IDF</span><span>Streamlit</span><span>Three.js</span></div>
-              <div class="links">
-                <a href="https://huggingface.co/spaces/Shikher2035b/predator-detection" target="_blank" rel="noopener" aria-label="COPDS demo on Hugging Face"><svg><use href="#play"/></svg>Hugging Face</a>
-                <a href="https://huggingface.co/spaces/Shikher2035b/predator-detection/tree/main" target="_blank" rel="noopener" aria-label="COPDS source code on Hugging Face"><svg><use href="#code"/></svg>Source</a>
-              </div>
-            </div>
-          </article>
-          <article class="project safety">
-            <div class="cover"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22325%22%20viewBox%3D%220%200%20600%20325%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22glow%22%20cx%3D%2247%25%22%20cy%3D%2249%25%22%20r%3D%2270%25%22%3E%3Cstop%20stop-color%3D%22%2324477c%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23101e3a%22%2F%3E%3C%2FradialGradient%3E%3Cpattern%20id%3D%22grid%22%20width%3D%2228%22%20height%3D%2228%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M28%200H0V28%22%20fill%3D%22none%22%20stroke%3D%22%23a5ccff%22%20stroke-opacity%3D%22.11%22%2F%3E%3Ccircle%20cx%3D%221%22%20cy%3D%221%22%20r%3D%221%22%20fill%3D%22%23a5ccff%22%20opacity%3D%22.42%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Crect%20width%3D%22600%22%20height%3D%22325%22%20fill%3D%22url(%23glow)%22%2F%3E%3Crect%20width%3D%22600%22%20height%3D%22325%22%20fill%3D%22url(%23grid)%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M108%20163h70m148%200h28q12%200%2012-12V94q0-12%2012-12h35M326%20163h28q12%200%2012%2012v56q0%2012%2012%2012h35%22%20stroke%3D%22%2383b7ff%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22m170%20155%208%208-8%208M405%2074l8%208-8%208M405%20235l8%208-8%208%22%20stroke%3D%22%23c5e3ff%22%20stroke-width%3D%223%22%2F%3E%3Crect%20x%3D%2232%22%20y%3D%22137%22%20width%3D%2276%22%20height%3D%2252%22%20rx%3D%2210%22%20fill%3D%22%23182e55%22%20stroke%3D%22%2392baf7%22%20stroke-width%3D%221.8%22%2F%3E%3Cpath%20d%3D%22M48%20151h44m-44%2012h32m-32%2012h40%22%20stroke%3D%22%23d1e7ff%22%20stroke-width%3D%223%22%2F%3E%3Crect%20x%3D%22178%22%20y%3D%22120%22%20width%3D%22148%22%20height%3D%2286%22%20rx%3D%2215%22%20fill%3D%22%231b3768%22%20stroke%3D%22%23a5ccff%22%20stroke-width%3D%222.5%22%2F%3E%3Cpath%20d%3D%22M213%20147h31l15%2016-15%2016h-31m46-16h22m-7-7%207%207-7%207%22%20stroke%3D%22%23deedff%22%20stroke-width%3D%223.5%22%2F%3E%3Crect%20x%3D%22413%22%20y%3D%2243%22%20width%3D%22152%22%20height%3D%2278%22%20rx%3D%2212%22%20fill%3D%22%23193c62%22%20stroke%3D%22%2394e3df%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%22413%22%20y%3D%22204%22%20width%3D%22152%22%20height%3D%2278%22%20rx%3D%2212%22%20fill%3D%22%23203b70%22%20stroke%3D%22%23a5ccff%22%20stroke-width%3D%222%22%2F%3E%3Cg%20stroke%3D%22%23a5ccff%22%20stroke-width%3D%222%22%20opacity%3D%22.75%22%3E%3Cpath%20d%3D%22M42%20107h78m-78%20112h78m292-69h145m-145%2025h145%22%20stroke-dasharray%3D%223%207%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3Cg%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20text-anchor%3D%22middle%22%3E%3Ctext%20x%3D%22252%22%20y%3D%22193%22%20fill%3D%22%23e5f1ff%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20letter-spacing%3D%222%22%3ERELAY%3C%2Ftext%3E%3Ctext%20x%3D%22489%22%20y%3D%2277%22%20fill%3D%22%23c5f9f3%22%20font-size%3D%2220%22%20font-weight%3D%22700%22%3EQwen%200.5B%3C%2Ftext%3E%3Ctext%20x%3D%22489%22%20y%3D%22100%22%20fill%3D%22%23a3d7df%22%20font-size%3D%2212%22%20letter-spacing%3D%221%22%3ESMALL%20MODEL%3C%2Ftext%3E%3Ctext%20x%3D%22489%22%20y%3D%22238%22%20fill%3D%22%23e0efff%22%20font-size%3D%2220%22%20font-weight%3D%22700%22%3EQwen%203B%3C%2Ftext%3E%3Ctext%20x%3D%22489%22%20y%3D%22261%22%20fill%3D%22%23b3cff9%22%20font-size%3D%2212%22%20letter-spacing%3D%221%22%3ELARGE%20MODEL%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E" width="600" height="325" loading="lazy" alt=""></div>
-            <div class="details">
-              <span class="field">LLM inference &amp; routing</span>
-              <h3>Relay v2 — Budget-Aware AI Gateway</h3>
-              <p>I built a gateway that routes requests between two local Qwen models using budget and confidence checks, with caching and fallback. Explore routing decisions and measured trade-offs in the recorded demo.</p>
-              <div class="tags"><span>Python</span><span>Qwen2.5</span><span>llama.cpp</span><span>LLM evaluation</span></div>
-              <div class="links">
-                <a href="https://huggingface.co/spaces/Shikher2035b/relay-model-routing-lab" target="_blank" rel="noopener" aria-label="Relay v2 recorded interactive demo on Hugging Face"><svg><use href="#play"/></svg>Replay demo</a>
-                <a href="https://github.com/Shikhersingh01/relay-ai-gateway" target="_blank" rel="noopener" aria-label="Relay v2 source on GitHub"><svg><use href="#github"/></svg>GitHub</a>
-              </div>
-            </div>
-          </article>
-          <article class="project systems">
-            <div class="cover"><img src="assets/cpu.svg" width="600" height="325" loading="lazy" alt=""></div>
-            <div class="details">
-              <span class="field">Operating systems</span>
-              <h3>Adaptive Resource Allocation</h3>
-              <p>I built a round-robin CPU scheduling simulator that changes time slices based on waiting time and gives long-waiting processes higher priority.</p>
-              <div class="tags"><span>C++</span><span>STL</span><span>GCC</span><span>CPU scheduling</span></div>
-              <div class="links">
-                <a href="https://github.com/Shikhersingh01/adaptive-resource-allocation" target="_blank" rel="noopener" aria-label="Adaptive Resource Allocation on GitHub"><svg><use href="#github"/></svg>GitHub</a>
-              </div>
-            </div>
-          </article>
-        </div>
-        <p class="space-note">If a demo is sleeping, select “Restart this Space” on Hugging Face.</p>
-      </div>
-    </section>
-    <section id="education" class="band">
-      <div class="wrap education reveal">
-        <h2>Education &amp; milestones</h2>
-        <ol class="timeline">
-          <li><span>Aug 2024 – Present</span><h3>B.Tech in Computer Science &amp; Engineering</h3>
-            <p>Lovely Professional University, Phagwara · AI/ML minor</p>
-            <p>Coursework includes algorithms, computer networks, deep learning for NLP and computer vision.</p></li>
-          <li><time datetime="2025-07">Jul 2025</time><h3>Community cybersecurity workshops</h3>
-            <p>Led NGO sessions on spotting phishing attempts and browsing safely.</p></li>
-        </ol>
-      </div>
-    </section>
-  </main>
-  <footer id="contact" class="band">
-    <div class="wrap">
-      <div class="contact">
-        <div>
-          <h2>Get in touch</h2>
-          <p>I’m looking for AI/ML and software engineering internships.</p>
-          <div class="email">
-            <a id="email" href="mailto:shikhersingh362@gmail.com"><svg><use href="#mail"/></svg>shikhersingh362@gmail.com</a>
-            <button id="copy" class="icon-button" aria-label="Copy email address" title="Copy email address"><svg><use href="#copy-icon"/></svg></button>
-            <span id="feedback" role="status"></span>
-          </div>
-        </div>
-        <div class="actions">
-          <a href="https://www.linkedin.com/in/shiker-singh01/" target="_blank" rel="noopener"><svg><use href="#linkedin"/></svg>LinkedIn</a>
-          <a href="https://leetcode.com/u/shikher_singh/" target="_blank" rel="noopener" aria-label="LeetCode profile"><svg><use href="#leetcode"/></svg>LeetCode</a>
-          <a class="primary" href="assets/Shikher_CV.pdf" download><svg><use href="#download"/></svg>Download CV</a>
-        </div>
-      </div>
-      <div class="end"><small>© <span id="year">2026</span> Shikher Singh</small><a href="#home">Back to top</a></div>
-    </div>
-  </footer>
-</body>
-</html>
+<a class="skip" href="#home">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="#home" aria-label="Shikher Singh, home"><svg aria-hidden="true"><use href="#mark"/></svg>Shikher Singh</a>
+<nav id="navigation" aria-label="Main"><a href="#home" aria-current="location">Home</a><a href="#projects">Work</a><a href="#skills">Skills</a><a href="#education">About</a><a href="#contact">Contact</a></nav>
+<div class="controls"><button class="icon-button" id="theme" aria-label="Dark mode" aria-pressed="false"><svg class="light-icon"><use href="#moon"/></svg><svg class="dark-icon"><use href="#sun"/></svg></button><button class="icon-button" id="toggle" aria-label="Menu" aria-controls="navigation" aria-expanded="false"><svg><use href="#menu"/></svg></button></div>
+</div></header>
+<main>
+<section id="home" class="hero" aria-labelledby="name"><div class="wrap">
+<div class="hero-grid"><div>
+<span class="availability"><i></i>Open to internships &amp; technical collaborations</span>
+<p class="name">Hi, I'm Shikher Singh.</p>
+<h1 id="name">I build AI systems<span>.</span><br>I measure what works<span>.</span></h1>
+<p class="intro">Computer Science &amp; Engineering undergraduate, AI/ML minor at Lovely Professional University. I’m exploring efficient LLM inference, evaluation, and practical machine learning through projects you can run, inspect, and reproduce.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a><a class="btn" href="assets/Shikher_CV.pdf" download><svg aria-hidden="true"><use href="#download"/></svg>Download CV</a></div>
+<div class="socials"><a href="https://github.com/Shikhersingh01" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a><a href="https://www.linkedin.com/in/shiker-singh01/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a><a href="https://huggingface.co/Shikher2035b" target="_blank" rel="noopener">Hugging Face ↗</a><a href="https://leetcode.com/u/shikher_singh/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#leetcode"/></svg>LeetCode</a></div>
+</div><div class="portrait-card"><div id="studio"><span class="initials" aria-hidden="true">SS</span><img src="assets/profile.jpg" alt="Portrait of Shikher Singh" width="1254" height="1254" fetchpriority="high"></div><button id="view" hidden>View photo</button><div class="id-line"><strong>Shikher Singh</strong><span class="mono">LPU · CSE</span></div><p class="id-sub">AI/ML undergraduate · Jammu, India</p></div></div>
+<div class="quickfacts"><div><small>FOCUS</small><b>LLM evaluation</b></div><div><small>METHOD</small><b>Build · test · iterate</b></div><div><small>AVAILABLE FOR</small><b>AI/ML internships</b></div></div>
+</div></section>
+<section id="projects" class="section"><div class="wrap">
+<div class="section-head"><div><div class="kicker">01 / Featured work</div><h2>From idea to measured evidence.</h2></div><p>My latest work explores when using a larger language model is worth the extra compute. A result is only useful if the limitations are visible too.</p></div>
+<article class="feature" aria-labelledby="relay-title">
+<div class="feature-top"><div class="feature-main"><p class="date">DEC 2026 · OPEN-SOURCE RESEARCH PROTOTYPE</p><h3 id="relay-title">Relay v2<br>Budget-aware AI gateway</h3>
+<p>Routes requests across local Qwen2.5 models under cost and latency constraints. Calibration estimates model benefit; a confidence check enables selective retries. Exact-response caching and request traces make decisions inspectable.</p>
+<div class="actions"><a class="btn primary" href="https://huggingface.co/spaces/Shikher2035b/relay-model-routing-lab" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#play"/></svg>Try the replay lab ↗</a><a class="btn" href="https://github.com/Shikhersingh01/relay-ai-gateway" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg>Source code</a></div>
+</div><div class="feature-visual"><span class="mono">SYSTEM OVERVIEW / RELAY</span><div class="diagram" aria-label="A request enters Relay, which chooses a small or large model according to limits."><div class="node">Request<small>Task + budget</small></div><div class="node router">Relay<small>Cache + policy</small></div><div class="models"><div class="node model">Qwen 0.5B<small>1 credit</small></div><div class="node model">Qwen 3B<small>5 credits</small></div></div></div><p class="diagram-note">One optional retry, only when the calibration evidence and remaining limits justify it. The result includes a trace of calls and estimated cost.</p></div></div>
+<div class="metrics"><div class="metric"><strong>61.1%</strong><small>HELD-OUT QUALITY</small><p>22/36 correct vs 21/36 always-large.</p></div><div class="metric"><strong>5.0%</strong><small>FEWER MODELED CREDITS</small><p>171 vs 180, illustrative pricing only.</p></div><div class="metric"><strong>10.41s</strong><small>ADAPTIVE P95 LATENCY</small><p>Higher than always-large at 5.63s.</p></div></div>
+<div class="feature-bottom"><div><h4>What I tested</h4><p>36 calibration prompts, 36 separate held-out prompts, and nine repeat requests per policy. Four routing strategies were compared on one local CPU run.</p><p>Adaptive routing got one extra answer right than always-large at slightly lower modeled cost, but slower tail latency. The result isn't proof of general superiority.</p><p><a class="text-link" href="https://github.com/Shikhersingh01/relay-ai-gateway/blob/main/reports/LLM_REPORT.md" target="_blank" rel="noopener">Read benchmark &amp; failure analysis ↗</a></p></div>
+<div><h4>Measured benchmark</h4><div class="table-wrap"><table><thead><tr><th scope="col">Policy</th><th scope="col">Correct</th><th scope="col">Credits</th><th scope="col">p95</th></tr></thead><tbody><tr><th scope="row">Relay</th><td>22/36</td><td>171</td><td>10.41s</td></tr><tr><th scope="row">Always large</th><td>21/36</td><td>180</td><td>5.63s</td></tr><tr><th scope="row">20-word rule</th><td>18/36</td><td>82</td><td>9.23s</td></tr><tr><th scope="row">No retry</th><td>17/36</td><td>98</td><td>9.40s</td></tr></tbody></table></div><p class="note">Credits are modeled, not actual API charges. Quality uses 36 unique tasks; credits and p95 include repeat requests. The public lab replays recorded outputs rather than running live models.</p></div></div>
+</article>
+<div class="section-head" style="margin:48px 0 20px"><div><div class="kicker">02 / Other projects</div><h2>Applied ML &amp; software systems</h2></div><p>Different problems, one habit: build a working implementation and document what it does.</p></div>
+<div class="grid">
+<article class="project"><img class="cover" src="assets/agri.svg" alt="" width="600" height="325" loading="lazy"><div class="body"><span class="date">APR 2026 / APPLIED ML</span><h3>Agri-AI</h3><p>Crop yield estimation and fertilizer recommendation using XGBoost pipelines, soil inputs, and a weather API for yield prediction.</p><div class="facts">5,000 synthetic training samples · regression and classification · Gradio interface.</div><div class="tags"><span class="tag">Python</span><span class="tag">XGBoost</span><span class="tag">scikit-learn</span><span class="tag">REST API</span></div><div class="inline-links"><a class="text-link" href="https://huggingface.co/spaces/Shikher2035b/agri-ai-crop-prediction" target="_blank" rel="noopener">Demo ↗</a><a class="text-link" href="https://github.com/Shikhersingh01/Agriai" target="_blank" rel="noopener">GitHub ↗</a></div></div></article>
+<article class="project"><img class="cover" src="assets/safety.svg" alt="" width="600" height="325" loading="lazy"><div class="body"><span class="date">APR 2025 / NLP</span><h3>Child Online Predator Detection System</h3><p>Combines TF-IDF with behavioural indicators to flag risky conversations for human review. Compares three classifiers rather than relying on accuracy alone.</p><div class="facts">PAN-2012 ingestion support · synthetic demo fallback · precision, recall, F1 and ROC-AUC.</div><div class="tags"><span class="tag">Python</span><span class="tag">NLP</span><span class="tag">TF-IDF</span><span class="tag">Streamlit</span></div><div class="inline-links"><a class="text-link" href="https://huggingface.co/spaces/Shikher2035b/predator-detection" target="_blank" rel="noopener">Demo ↗</a><a class="text-link" href="https://huggingface.co/spaces/Shikher2035b/predator-detection/tree/main" target="_blank" rel="noopener">Source ↗</a></div></div></article>
+<article class="project"><img class="cover" src="assets/cpu.svg" alt="" width="600" height="325" loading="lazy"><div class="body"><span class="date">JAN 2025 / OPERATING SYSTEMS</span><h3>Adaptive Resource Allocation</h3><p>A C++ round-robin scheduling simulator that adjusts its time quantum from two to eight units according to average waiting time.</p><div class="facts">FIFO ready queue · process states · waiting and turnaround time · simulated resource utilization.</div><div class="tags"><span class="tag">C++</span><span class="tag">STL</span><span class="tag">GCC</span><span class="tag">OS</span></div><div class="inline-links"><a class="text-link" href="https://github.com/Shikhersingh01/adaptive-resource-allocation" target="_blank" rel="noopener">GitHub ↗</a></div></div></article>
+</div><p class="note description" style="margin-top:13px">Hugging Face demos may need to wake from sleep before opening.</p>
+</div></section>
+<section id="skills" class="section"><div class="wrap">
+<div class="section-head"><div><div class="kicker">03 / Toolkit</div><h2>Technical skills</h2></div><p>Tools and concepts I’ve worked with in university coursework and hands-on projects.</p></div>
+<div class="two-cols"><div class="panel"><h3>AI &amp; machine learning</h3><div class="skill-list"><div class="skill-group"><h4>LLM systems</h4><p>Inference, model routing, confidence-based fallback, caching, benchmarking, Qwen, Ollama, llama.cpp.</p></div><div class="skill-group"><h4>ML &amp; NLP</h4><p>Classification, regression, TF-IDF, feature engineering, model training, deep learning coursework.</p></div><div class="skill-group"><h4>Evaluation</h4><p>Precision, recall, F1, ROC-AUC, confusion matrices, held-out evaluation.</p></div><div class="skill-group"><h4>Python ecosystem</h4><p>NumPy, pandas, scikit-learn, XGBoost, Matplotlib, Gradio, Streamlit.</p></div></div></div>
+<div class="panel"><h3>Software engineering</h3><div class="skill-list"><div class="skill-group"><h4>Programming</h4><p>Python, C, C++, Java, HTML, CSS, JavaScript.</p></div><div class="skill-group"><h4>Systems &amp; data</h4><p>Algorithms, data structures, OS scheduling, computer networks, SQL, REST APIs.</p></div><div class="skill-group"><h4>Developer tools</h4><p>Git, GitHub, VS Code, Postman, Hugging Face, Colab.</p></div><div class="skill-group"><h4>Current interests</h4><p>AI infrastructure, reliable model evaluation, efficient local inference.</p></div></div></div></div>
+</div></section>
+<section id="education" class="section"><div class="wrap"><div class="section-head"><div><div class="kicker">04 / Background</div><h2>About &amp; education</h2></div></div><div class="two-cols"><div class="panel" id="about"><h3>My approach</h3><p>I’m a computer science student from Jammu interested in building useful AI products and learning how to make them reliable. I value experiments that show what works, what fails, and where to improve next. I’m currently looking for internship opportunities and collaborators interested in AI systems.</p><div class="credential"><svg aria-hidden="true"><use href="#cap"/></svg><div><b>B.Tech, Computer Science &amp; Engineering</b><p>Lovely Professional University · AI/ML minor<br>Aug 2024 – expected 2028</p></div></div></div><div class="panel"><h3>Credentials &amp; milestones</h3><div class="credential"><svg aria-hidden="true"><use href="#layers"/></svg><div><b>Microsoft Certified: Fabric Analytics Engineer Associate</b><p>Microsoft · November 2026</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7531959987003236352/" target="_blank" rel="noopener">Certification announcement ↗</a></div></div><div class="credential"><svg aria-hidden="true"><use href="#network"/></svg><div><b>Community cybersecurity workshops</b><p>July 2025 · NGO sessions on phishing awareness and safe browsing.</p></div></div></div></div></div></section>
+<section id="contact" class="section"><div class="wrap"><div class="contact-box"><div><div class="kicker">05 / Let's connect</div><h2>Have an interesting AI problem?</h2><p>I’m open to AI/ML and software engineering internships, practical research projects, and conversations about piloting Relay on non-sensitive test workloads.</p><div class="email"><a id="email" href="mailto:shikhersingh362@gmail.com">shikhersingh362@gmail.com</a><button id="copy" class="icon-button" aria-label="Copy email address" title="Copy email address"><svg aria-hidden="true"><use href="#copy-icon"/></svg></button><span id="feedback" class="feedback" role="status"></span></div></div><div class="actions"><a class="btn" href="mailto:shikhersingh362@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>Get in touch</a><a class="btn" href="assets/Shikher_CV.pdf" download><svg aria-hidden="true"><use href="#download"/></svg>Download CV</a></div></div></div></section>
+</main><footer class="wrap footer"><span>© <span id="year">2026</span> Shikher Singh · Built for humans, backed by evidence.</span><a href="#home">Back to top ↑</a></footer></body></html>
